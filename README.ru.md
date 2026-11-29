@@ -37,13 +37,58 @@ Thin, Double, Pixel) и 5 палитр в стиле Solid (Turquoise, Pink Mint
 В каждой схеме все 17 ролей Windows: обычный, справка, фоновый режим, занят, точный выбор, текст, рукописный ввод,
 недоступно, четыре направления размера, перемещение, альтернативный, ссылка, местоположение и человек.
 
+## Где скачать
+
+Курсоры одни и те же на всех сайтах; главный - выпуск на GitHub, остальные - для тех, кто ищет курсоры там.
+
+| Сайт | Что там |
+| --- | --- |
+| [GitHub Releases](https://github.com/ALEXalesha/Cursors/releases/tag/v1.2.1) | 1.2.1: архивы базовых и брендовых схем; установщик, пакеты Linux и macOS остались 1.2.0 (в них ничего не менялось) |
+| [itch.io](https://alexaloysha.itch.io/alexalesha-cursors) | те же пять файлов, бесплатно |
+| [RW-Designer](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) | 24 набора по 17 курсоров, ссылки в таблице ниже |
+| [DeviantArt](https://www.deviantart.com/alexaloysha/art/1415462068) | лист превью и ссылка на выпуск |
+| [ArtStation](https://www.artstation.com/artwork/vzEbaa) | лист превью |
+| [KDE Store / Pling](https://www.pling.com/p/2383084) | темы курсоров для Linux; gnome-look показывает ту же страницу |
+| [npm](https://www.npmjs.com/package/alexalesha-cursors) | PNG + CSS для сайтов |
+| [CodePen](https://codepen.io/uuctszth-the-vuer/pen/yybGVYm) | живое демо CSS |
+| [Scoop](https://github.com/ALEXalesha/scoop-bucket) | `scoop bucket add alexalesha https://github.com/ALEXalesha/scoop-bucket`, потом `scoop install alexalesha/alexalesha-cursors` |
+| [winget](https://github.com/microsoft/winget-pkgs/pull/492422) | скоро: манифест ждёт модератора |
+| [GitLab](https://gitlab.com/ALEXalesha/Cursors) | зеркало исходников |
+
+| Схема | RW-Designer |
+| --- | --- |
+| Classic Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) |
+| Classic Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-light) |
+| Clear Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-clear-light) |
+| Gradient Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-dark) |
+| Gradient Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-light) |
+| Gradient Clear Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-clear-dark) |
+| Classic Dark Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark-plain) |
+| Classic Light Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-light-plain) |
+| Clear Light Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-clear-light-plain) |
+| Brand Solid | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-solid) |
+| Brand Neon | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-neon) |
+| Brand Glass | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-glass) |
+| Brand Flat | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-flat) |
+| Brand Chevron | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-chevron) |
+| Brand Volume | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-volume) |
+| Brand Sticker | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-sticker) |
+| Brand Thin | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-thin) |
+| Brand Double | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-double) |
+| Brand Pixel | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-pixel) |
+| Brand Turquoise | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-turquoise) |
+| Brand Pink Mint | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-pink-mint) |
+| Brand Sunset | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-sunset) |
+| Brand Ice | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-ice) |
+| Brand Acid | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-acid) |
+
 ## Установка
 
 **Windows, проще всего** (с 1.2.0): запустите `ALEXalesha-Cursors-Setup-1.2.0.exe` из
 [Releases](https://github.com/ALEXalesha/Cursors/releases/latest). Ставит все 24 схемы для текущего пользователя (без прав
 администратора), показывает превью и включает выбранную. Удаление - Параметры -> Приложения, курсоры Windows
-возвращаются. Тихо: `/VERYSILENT /SCHEME="Classic Dark"`. Ещё `winget install ALEXalesha.Cursors` и Scoop - когда
-манифесты примут.
+возвращаются. Тихо: `/VERYSILENT /SCHEME="Classic Dark"`. Scoop уже работает (см. таблицу выше);
+`winget install ALEXalesha.Cursors` - когда примут манифест.
 
 **Windows вручную:** скачайте архив из [Releases](https://github.com/ALEXalesha/Cursors/releases/latest) и распакуйте.
 
@@ -90,7 +135,10 @@ uv run --no-project --with skia-python --with numpy --with "pillow>=11.3" --with
 Законы: Windows открывает каждый файл на размерах 32-256; 17 ролей в порядке строки схемы Windows; каждый кадр `.ani` в
 пределе; ничего не обрезано краем холста, точка клика лежит на рисунке; остриё стрелки - точка клика; каждая роль
 попадает в свой размер; прозрачные схемы правда просвечивают; скин Mouse X читается обратно со всеми 13 ролями; сборка
-дважды даёт те же байты.
+дважды даёт те же байты; каждый `install.inf` (все 24 и те, что в zip выпуска) разбирается без ошибок, и SetupAPI
+Windows читает из него те же секции, папку и имя схемы (только чтение, ничего не ставится); в обоих README одни и те же
+сайты, ссылки правильного вида и совпадают с `docs/`, версия - как в коде. Установку руками проверять по
+[docs/проверка-install-inf.md](docs/проверка-install-inf.md).
 
 ## Лицензия
 
