@@ -24,7 +24,7 @@ ALL_NAMES = [n for *_, n in Bd.SCHEMES] + [n for *_, n in Bd.PLAIN] + [n for n, 
 # площадка -> вид ссылки (целиком); обязательные - из задания Алексея
 SITES = {
     'github': r'https://github\.com/MechtaFork/Cursors/releases/tag/v(\d+\.\d+\.\d+)',
-    'itch': r'https://mechtafork\.itch\.io/alexalesha-cursors',
+    'itch': r'https://mechtafork\.itch\.io/mechtafork-cursors',
     'rw': r'https://www\.rw-designer\.com/cursor-set/alexalesha-[a-z]+(-[a-z]+)*',
     'deviantart': r'https://www\.deviantart\.com/alexaloysha/art/\d+',
     'artstation': r'https://www\.artstation\.com/artwork/[A-Za-z0-9]+',

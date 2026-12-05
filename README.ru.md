@@ -44,7 +44,7 @@ Thin, Double, Pixel) и 5 палитр в стиле Solid (Turquoise, Pink Mint
 | Сайт | Что там |
 | --- | --- |
 | [GitHub Releases](https://github.com/MechtaFork/Cursors/releases/tag/v1.3.0) | 1.3.0: архивы базовых и брендовых схем, установщик, пакеты Linux и macOS |
-| [itch.io](https://mechtafork.itch.io/alexalesha-cursors) | те же пять файлов, бесплатно |
+| [itch.io](https://mechtafork.itch.io/mechtafork-cursors) | те же пять файлов, бесплатно |
 | [RW-Designer](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) | 24 набора по 17 курсоров, ссылки в таблице ниже |
 | [DeviantArt](https://www.deviantart.com/alexaloysha/art/1415462068) | лист превью и ссылка на выпуск |
 | [ArtStation](https://www.artstation.com/artwork/vzEbaa) | лист превью |
