@@ -25,7 +25,7 @@ MUTANTS = [
     ('установщик: порядок значений', 'src/ports.py', "for k, r in enumerate(REG))", "for k, r in enumerate(REG[::-1]))"),
     # 30.11: README и install.inf (tests/test_docs.py); пятое поле - закон, который должен упасть
     ('RU README без площадки', 'README.ru.md', "| [npm](https://www.npmjs.com/package/mechtafork-cursors) | PNG + CSS для сайтов |", "", 'test_readme_same_sites_in_both'),
-    ('ссылка itch.io по http', 'README.md', "[itch.io](https://alexaloysha", "[itch.io](http://alexaloysha", 'test_readme_same_sites_in_both'),
+    ('ссылка itch.io по http', 'README.md', "[itch.io](https://mechtafork", "[itch.io](http://mechtafork", 'test_readme_same_sites_in_both'),
     ('битая разметка ссылки', 'README.md', "[set](https://www.rw-designer.com/cursor-set/alexalesha-brand-acid)", "[set]((https://www.rw-designer.com/cursor-set/alexalesha-brand-acid)", 'test_readme_'),
     ('в README ссылка на Steam', 'README.md', "| Brand Acid | [set]", "| Brand Acid | [skin](https://steam" + "community.com/sharedfiles/filedetails/?id=3847655207) [set]", 'test_no_steam_links'),
     ('список Мастерской уходит на GitHub', 'tools/publish.conf', "DROP_PATHS=(docs/mousex-workshop-ids.md)", "DROP_PATHS=()", 'test_no_steam_links'),
