@@ -46,7 +46,7 @@ cursors there.
 | --- | --- |
 | [GitHub Releases](https://github.com/MechtaFork/Cursors/releases/tag/v1.3.0) | 1.3.0: the base and brand zips, the installer, Linux and macOS packages |
 | [itch.io](https://mechtafork.itch.io/mechtafork-cursors) | the same five files, free |
-| [RW-Designer](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) | 24 cursor sets of 17 cursors, links in the table below |
+| [RW-Designer](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark) | 24 cursor sets of 17 cursors, links in the table below |
 | [DeviantArt](https://www.deviantart.com/mechtafork/art/1417965733) | the preview sheet and a link to the release |
 | [ArtStation](https://www.artstation.com/artwork/vzEbaa) | the preview sheet |
 | [KDE Store / Pling](https://www.pling.com/p/2383084) | Linux cursor themes; gnome-look shows the same page |
@@ -58,30 +58,30 @@ cursors there.
 
 | Scheme | RW-Designer |
 | --- | --- |
-| Classic Dark | [set](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) |
-| Classic Light | [set](https://www.rw-designer.com/cursor-set/alexalesha-classic-light) |
-| Clear Light | [set](https://www.rw-designer.com/cursor-set/alexalesha-clear-light) |
-| Gradient Dark | [set](https://www.rw-designer.com/cursor-set/alexalesha-gradient-dark) |
-| Gradient Light | [set](https://www.rw-designer.com/cursor-set/alexalesha-gradient-light) |
-| Gradient Clear Dark | [set](https://www.rw-designer.com/cursor-set/alexalesha-gradient-clear-dark) |
-| Classic Dark Plain | [set](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark-plain) |
-| Classic Light Plain | [set](https://www.rw-designer.com/cursor-set/alexalesha-classic-light-plain) |
-| Clear Light Plain | [set](https://www.rw-designer.com/cursor-set/alexalesha-clear-light-plain) |
-| Brand Solid | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-solid) |
-| Brand Neon | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-neon) |
-| Brand Glass | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-glass) |
-| Brand Flat | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-flat) |
-| Brand Chevron | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-chevron) |
-| Brand Volume | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-volume) |
-| Brand Sticker | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-sticker) |
-| Brand Thin | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-thin) |
-| Brand Double | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-double) |
-| Brand Pixel | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-pixel) |
-| Brand Turquoise | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-turquoise) |
-| Brand Pink Mint | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-pink-mint) |
-| Brand Sunset | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-sunset) |
-| Brand Ice | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-ice) |
-| Brand Acid | [set](https://www.rw-designer.com/cursor-set/alexalesha-brand-acid) |
+| Classic Dark | [set](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark) |
+| Classic Light | [set](https://www.rw-designer.com/cursor-set/mechtafork-classic-light) |
+| Clear Light | [set](https://www.rw-designer.com/cursor-set/mechtafork-clear-light) |
+| Gradient Dark | [set](https://www.rw-designer.com/cursor-set/mechtafork-gradient-dark) |
+| Gradient Light | [set](https://www.rw-designer.com/cursor-set/mechtafork-gradient-light) |
+| Gradient Clear Dark | [set](https://www.rw-designer.com/cursor-set/mechtafork-gradient-clear-dark) |
+| Classic Dark Plain | [set](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark-plain) |
+| Classic Light Plain | [set](https://www.rw-designer.com/cursor-set/mechtafork-classic-light-plain) |
+| Clear Light Plain | [set](https://www.rw-designer.com/cursor-set/mechtafork-clear-light-plain) |
+| Brand Solid | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-solid) |
+| Brand Neon | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-neon) |
+| Brand Glass | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-glass) |
+| Brand Flat | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-flat) |
+| Brand Chevron | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-chevron) |
+| Brand Volume | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-volume) |
+| Brand Sticker | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-sticker) |
+| Brand Thin | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-thin) |
+| Brand Double | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-double) |
+| Brand Pixel | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-pixel) |
+| Brand Turquoise | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-turquoise) |
+| Brand Pink Mint | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-pink-mint) |
+| Brand Sunset | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-sunset) |
+| Brand Ice | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-ice) |
+| Brand Acid | [set](https://www.rw-designer.com/cursor-set/mechtafork-brand-acid) |
 
 ## Install
 

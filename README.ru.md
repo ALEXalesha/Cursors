@@ -45,7 +45,7 @@ Thin, Double, Pixel) и 5 палитр в стиле Solid (Turquoise, Pink Mint
 | --- | --- |
 | [GitHub Releases](https://github.com/MechtaFork/Cursors/releases/tag/v1.3.0) | 1.3.0: архивы базовых и брендовых схем, установщик, пакеты Linux и macOS |
 | [itch.io](https://mechtafork.itch.io/mechtafork-cursors) | те же пять файлов, бесплатно |
-| [RW-Designer](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) | 24 набора по 17 курсоров, ссылки в таблице ниже |
+| [RW-Designer](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark) | 24 набора по 17 курсоров, ссылки в таблице ниже |
 | [DeviantArt](https://www.deviantart.com/mechtafork/art/1417965733) | лист превью и ссылка на выпуск |
 | [ArtStation](https://www.artstation.com/artwork/vzEbaa) | лист превью |
 | [KDE Store / Pling](https://www.pling.com/p/2383084) | темы курсоров для Linux; gnome-look показывает ту же страницу |
@@ -57,30 +57,30 @@ Thin, Double, Pixel) и 5 палитр в стиле Solid (Turquoise, Pink Mint
 
 | Схема | RW-Designer |
 | --- | --- |
-| Classic Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark) |
-| Classic Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-light) |
-| Clear Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-clear-light) |
-| Gradient Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-dark) |
-| Gradient Light | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-light) |
-| Gradient Clear Dark | [набор](https://www.rw-designer.com/cursor-set/alexalesha-gradient-clear-dark) |
-| Classic Dark Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-dark-plain) |
-| Classic Light Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-classic-light-plain) |
-| Clear Light Plain | [набор](https://www.rw-designer.com/cursor-set/alexalesha-clear-light-plain) |
-| Brand Solid | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-solid) |
-| Brand Neon | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-neon) |
-| Brand Glass | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-glass) |
-| Brand Flat | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-flat) |
-| Brand Chevron | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-chevron) |
-| Brand Volume | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-volume) |
-| Brand Sticker | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-sticker) |
-| Brand Thin | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-thin) |
-| Brand Double | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-double) |
-| Brand Pixel | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-pixel) |
-| Brand Turquoise | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-turquoise) |
-| Brand Pink Mint | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-pink-mint) |
-| Brand Sunset | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-sunset) |
-| Brand Ice | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-ice) |
-| Brand Acid | [набор](https://www.rw-designer.com/cursor-set/alexalesha-brand-acid) |
+| Classic Dark | [набор](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark) |
+| Classic Light | [набор](https://www.rw-designer.com/cursor-set/mechtafork-classic-light) |
+| Clear Light | [набор](https://www.rw-designer.com/cursor-set/mechtafork-clear-light) |
+| Gradient Dark | [набор](https://www.rw-designer.com/cursor-set/mechtafork-gradient-dark) |
+| Gradient Light | [набор](https://www.rw-designer.com/cursor-set/mechtafork-gradient-light) |
+| Gradient Clear Dark | [набор](https://www.rw-designer.com/cursor-set/mechtafork-gradient-clear-dark) |
+| Classic Dark Plain | [набор](https://www.rw-designer.com/cursor-set/mechtafork-classic-dark-plain) |
+| Classic Light Plain | [набор](https://www.rw-designer.com/cursor-set/mechtafork-classic-light-plain) |
+| Clear Light Plain | [набор](https://www.rw-designer.com/cursor-set/mechtafork-clear-light-plain) |
+| Brand Solid | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-solid) |
+| Brand Neon | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-neon) |
+| Brand Glass | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-glass) |
+| Brand Flat | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-flat) |
+| Brand Chevron | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-chevron) |
+| Brand Volume | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-volume) |
+| Brand Sticker | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-sticker) |
+| Brand Thin | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-thin) |
+| Brand Double | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-double) |
+| Brand Pixel | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-pixel) |
+| Brand Turquoise | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-turquoise) |
+| Brand Pink Mint | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-pink-mint) |
+| Brand Sunset | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-sunset) |
+| Brand Ice | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-ice) |
+| Brand Acid | [набор](https://www.rw-designer.com/cursor-set/mechtafork-brand-acid) |
 
 ## Установка
 

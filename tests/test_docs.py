@@ -25,7 +25,7 @@ ALL_NAMES = [n for *_, n in Bd.SCHEMES] + [n for *_, n in Bd.PLAIN] + [n for n, 
 SITES = {
     'github': r'https://github\.com/MechtaFork/Cursors/releases/tag/v(\d+\.\d+\.\d+)',
     'itch': r'https://mechtafork\.itch\.io/mechtafork-cursors',
-    'rw': r'https://www\.rw-designer\.com/cursor-set/alexalesha-[a-z]+(-[a-z]+)*',
+    'rw': r'https://www\.rw-designer\.com/cursor-set/mechtafork-[a-z]+(-[a-z]+)*',
     'deviantart': r'https://www\.deviantart\.com/mechtafork/art/\d+',
     'artstation': r'https://www\.artstation\.com/artwork/[A-Za-z0-9]+',
     'pling': r'https://www\.pling\.com/p/\d+',
@@ -128,7 +128,7 @@ def test_readme_scheme_links_match_code_and_docs():
     assert len(rw) == len(ALL_NAMES)
     for short, rw_url in rows.items():
         name = 'MechtaFork ' + short
-        slug = 'alexalesha-' + short   # адреса наборов RW-Designer остались прежними (сайт не переименовывает)
+        slug = 'mechtafork-' + short   # 05.12 наборы RW-Designer пересозданы с адресами mechtafork-*
         slug = slug.lower().replace(' ', '-')
         assert site_of(rw_url) == 'rw' and rw_url == 'https://www.rw-designer.com/cursor-set/' + slug, name
         assert rw_url in rw, name
