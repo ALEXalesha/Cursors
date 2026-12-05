@@ -1,4 +1,4 @@
-# Законы схем курсоров ALEXalesha. Запуск:
+# Законы схем курсоров MechtaFork. Запуск:
 #   uv run --no-project --with skia-python --with numpy --with "pillow>=11.3" --with pytest --with pytest-cov python -I -m pytest tests
 # Собирают в tmp две схемы (базовую тёмную, прозрачную светлую) и одну брендовую - этого хватает, чтобы пройти все ветки
 # сборки; полная сборка 21 схемы - src/build.py.

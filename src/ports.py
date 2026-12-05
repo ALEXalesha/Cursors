@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-VERSION = '1.2.0'
+VERSION = '1.3.0'
 KEYS = ['arrow', 'help', 'working', 'busy', 'precision', 'text', 'pen', 'unavailable', 'ns', 'we', 'nwse', 'nesw',
         'move', 'up', 'link', 'pin', 'person']           # порядок строки схемы Windows (= scheme.ROLES)
 FILES = {'arrow': 'Pointer.cur', 'help': 'Help.cur', 'working': 'Working.ani', 'busy': 'Busy.ani',
@@ -98,8 +98,8 @@ XC_NAMES = {   # первое имя - файл, остальные - ссылк
     'up': ['up_arrow', 'center_ptr', 'sb_up_arrow'],
     'link': ['pointer', 'hand2', 'hand1', 'hand', 'pointing_hand', 'e29285e634086352946a0e7090d73106',
              '9d800788f1b08800ae810202380a0822'],
-    'pin': ['alexalesha-location'],
-    'person': ['alexalesha-person'],
+    'pin': ['mechtafork-location'],
+    'person': ['mechtafork-person'],
 }
 
 
@@ -132,7 +132,7 @@ def linux_theme(scheme_dir, name, out):
     tid = name.replace(' ', '-')
     d = os.path.join(out, 'linux', tid)
     os.makedirs(os.path.join(d, 'cursors'), exist_ok=True)
-    index = (f'[Icon Theme]\nName={name}\nComment=ALEXalesha Cursors {VERSION} - Windows 11 concept style, CC BY 4.0\n'
+    index = (f'[Icon Theme]\nName={name}\nComment=MechtaFork Cursors {VERSION} - Windows 11 concept style, CC BY 4.0\n'
              f'Inherits=Adwaita\n')
     open(os.path.join(d, 'index.theme'), 'w', encoding='utf-8', newline='\n').write(index)
     files = {}
@@ -193,8 +193,8 @@ def cape_bytes(scheme_dir, name):
              'HotSpotX': float(hot[0]), 'HotSpotY': float(hot[1]), 'PointsWide': float(MAC_PT),
              'PointsHigh': float(MAC_PT), 'Representations': reps}
         for i in ids: cursors[i] = c
-    cape = {'Author': 'ALEXalesha', 'CapeName': name, 'CapeVersion': 1.2, 'Cloud': False, 'Cursors': cursors,
-            'HiDPI': True, 'Identifier': 'com.alexalesha.cursors.' + name.lower().replace(' ', '-'),
+    cape = {'Author': 'MechtaFork', 'CapeName': name, 'CapeVersion': 1.2, 'Cloud': False, 'Cursors': cursors,
+            'HiDPI': True, 'Identifier': 'com.mechtafork.cursors.' + name.lower().replace(' ', '-'),
             'MinimumVersion': 2.0, 'Version': 2.0}
     return plistlib.dumps(cape, fmt=plistlib.FMT_XML, sort_keys=True)
 
@@ -207,11 +207,11 @@ CSS = {'arrow': 'default', 'help': 'help', 'working': 'progress', 'busy': 'wait'
 
 
 def web_scheme(scheme_dir, name, out):
-    """out/web/<id>/<роль>.png и @2x, out/web/<id>.css: переменные --alx-<роль> и класс .alx-<id> на весь сайт."""
-    sid = name.lower().replace('alexalesha ', '').replace(' ', '-')
+    """out/web/<id>/<роль>.png и @2x, out/web/<id>.css: переменные --mf-<роль> и класс .mf-<id> на весь сайт."""
+    sid = name.lower().replace('mechtafork ', '').replace(' ', '-')
     d = os.path.join(out, 'web', sid); os.makedirs(d, exist_ok=True)
-    lines = [f'/* ALEXalesha Cursors {VERSION} - {name}. CC BY 4.0, https://github.com/ALEXalesha/Cursors */',
-             f'.alx-{sid} {{']
+    lines = [f'/* MechtaFork Cursors {VERSION} - {name}. CC BY 4.0, https://github.com/MechtaFork/Cursors */',
+             f'.mf-{sid} {{']
     for key in KEYS:
         frames, _ = load_role(scheme_dir, key)
         n1, hx, hy, a1 = by_size(frames[0], 32)
@@ -219,39 +219,39 @@ def web_scheme(scheme_dir, name, out):
         Image.fromarray(a1, 'RGBA').save(os.path.join(d, f'{key}.png'), optimize=True)
         Image.fromarray(a2, 'RGBA').save(os.path.join(d, f'{key}@2x.png'), optimize=True)
         u1, u2 = f'url("{sid}/{key}.png")', f'url("{sid}/{key}@2x.png")'
-        lines.append(f'  --alx-{key}: {u1} {hx} {hy}, {CSS[key]};')
-        lines.append(f'  --alx-{key}-hd: image-set({u1} 1x, {u2} 2x) {hx} {hy}, {CSS[key]};')
-    lines += ['  cursor: var(--alx-arrow); cursor: var(--alx-arrow-hd);', '}',
-              f'.alx-{sid} a, .alx-{sid} button, .alx-{sid} [role="button"], .alx-{sid} summary, .alx-{sid} label[for] '
-              '{ cursor: var(--alx-link); cursor: var(--alx-link-hd); }',
-              f'.alx-{sid} input:not([type]), .alx-{sid} input[type="text"], .alx-{sid} input[type="search"], '
-              f'.alx-{sid} input[type="email"], .alx-{sid} input[type="password"], .alx-{sid} textarea, '
-              f'.alx-{sid} [contenteditable="true"] {{ cursor: var(--alx-text); cursor: var(--alx-text-hd); }}',
-              f'.alx-{sid} :disabled, .alx-{sid} [aria-disabled="true"] '
-              '{ cursor: var(--alx-unavailable); cursor: var(--alx-unavailable-hd); }',
-              f'.alx-{sid} [aria-busy="true"] {{ cursor: var(--alx-busy); cursor: var(--alx-busy-hd); }}', '']
+        lines.append(f'  --mf-{key}: {u1} {hx} {hy}, {CSS[key]};')
+        lines.append(f'  --mf-{key}-hd: image-set({u1} 1x, {u2} 2x) {hx} {hy}, {CSS[key]};')
+    lines += ['  cursor: var(--mf-arrow); cursor: var(--mf-arrow-hd);', '}',
+              f'.mf-{sid} a, .mf-{sid} button, .mf-{sid} [role="button"], .mf-{sid} summary, .mf-{sid} label[for] '
+              '{ cursor: var(--mf-link); cursor: var(--mf-link-hd); }',
+              f'.mf-{sid} input:not([type]), .mf-{sid} input[type="text"], .mf-{sid} input[type="search"], '
+              f'.mf-{sid} input[type="email"], .mf-{sid} input[type="password"], .mf-{sid} textarea, '
+              f'.mf-{sid} [contenteditable="true"] {{ cursor: var(--mf-text); cursor: var(--mf-text-hd); }}',
+              f'.mf-{sid} :disabled, .mf-{sid} [aria-disabled="true"] '
+              '{ cursor: var(--mf-unavailable); cursor: var(--mf-unavailable-hd); }',
+              f'.mf-{sid} [aria-busy="true"] {{ cursor: var(--mf-busy); cursor: var(--mf-busy-hd); }}', '']
     css = os.path.join(out, 'web', sid + '.css')
     open(css, 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
     return css
 
 
 def web_package(out, names):
-    pkg = {'name': 'alexalesha-cursors', 'version': VERSION, 'description':
+    pkg = {'name': 'mechtafork-cursors', 'version': VERSION, 'description':
            'Windows 11 concept style cursors for websites: 24 schemes, 17 roles, PNG 1x/2x + CSS.',
-           'license': 'CC-BY-4.0', 'homepage': 'https://github.com/ALEXalesha/Cursors',
-           'repository': {'type': 'git', 'url': 'https://github.com/ALEXalesha/Cursors.git'},
+           'license': 'CC-BY-4.0', 'homepage': 'https://github.com/MechtaFork/Cursors',
+           'repository': {'type': 'git', 'url': 'https://github.com/MechtaFork/Cursors.git'},
            'keywords': ['cursor', 'cursors', 'css', 'windows-11', 'ui'], 'files': ['*.css', '*/*.png', 'README.md'],
            'style': 'classic-dark.css'}
     open(os.path.join(out, 'web', 'package.json'), 'w', encoding='utf-8', newline='\n').write(
         json.dumps(pkg, indent=2) + '\n')
-    sids = [n.lower().replace('alexalesha ', '').replace(' ', '-') for n in names]
-    readme = ['# ALEXalesha Cursors for the web', '',
+    sids = [n.lower().replace('mechtafork ', '').replace(' ', '-') for n in names]
+    readme = ['# MechtaFork Cursors for the web', '',
               'Link a scheme and put its class on `<body>` (or any block):', '',
-              '```html', '<link rel="stylesheet" href="node_modules/alexalesha-cursors/classic-dark.css">',
-              '<body class="alx-classic-dark">', '```', '',
-              'Each scheme also defines CSS variables: `cursor: var(--alx-link-hd)` (1x/2x) or `var(--alx-link)`.',
+              '```html', '<link rel="stylesheet" href="node_modules/mechtafork-cursors/classic-dark.css">',
+              '<body class="mf-classic-dark">', '```', '',
+              'Each scheme also defines CSS variables: `cursor: var(--mf-link-hd)` (1x/2x) or `var(--mf-link)`.',
               'Animated Busy/Working are static here (browsers do not animate cursors).', '',
-              'Schemes: ' + ', '.join(f'`{s}`' for s in sids), '', 'License: CC BY 4.0 - ALEXalesha.', '']
+              'Schemes: ' + ', '.join(f'`{s}`' for s in sids), '', 'License: CC BY 4.0 - MechtaFork.', '']
     open(os.path.join(out, 'web', 'README.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(readme))
 
 
@@ -274,24 +274,24 @@ def preview_bmp(scheme_dir, path):
     im.save(path, format='BMP')
 
 
-ISS = r'''; ALEXalesha Cursors {ver} - установщик (сгенерирован src/ports.py, не править руками)
+ISS = r'''; MechtaFork Cursors {ver} - установщик (сгенерирован src/ports.py, не править руками)
 [Setup]
 AppId={{{{6F1B2C4E-9A7D-4E5B-8C3A-A1E5C0B7D2F4}}
-AppName=ALEXalesha Cursors
+AppName=MechtaFork Cursors
 AppVersion={ver}
-AppVerName=ALEXalesha Cursors {ver}
-AppPublisher=ALEXalesha
-AppPublisherURL=https://github.com/ALEXalesha/Cursors
-DefaultDirName={{localappdata}}\ALEXalesha Cursors
+AppVerName=MechtaFork Cursors {ver}
+AppPublisher=MechtaFork
+AppPublisherURL=https://github.com/MechtaFork/Cursors
+DefaultDirName={{localappdata}}\MechtaFork Cursors
 DisableDirPage=yes
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 OutputDir=.
-OutputBaseFilename=ALEXalesha-Cursors-Setup-{ver}
+OutputBaseFilename=MechtaFork-Cursors-Setup-{ver}
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
-UninstallDisplayName=ALEXalesha Cursors
+UninstallDisplayName=MechtaFork Cursors
 VersionInfoVersion={ver}.0
 
 [Languages]
@@ -353,7 +353,7 @@ begin
   Result := 0;
   want := Lowercase(ExpandConstant('{{param:SCHEME|Classic Dark}}'));
   for i := 0 to SCHEMES_N - 1 do
-    if (Lowercase(Names[i]) = want) or (Lowercase(Names[i]) = 'alexalesha ' + want) then Result := i;
+    if (Lowercase(Names[i]) = want) or (Lowercase(Names[i]) = 'mechtafork ' + want) then Result := i;
 end;
 
 procedure InitializeWizard();
@@ -401,7 +401,7 @@ procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
 var cur: String; k: Integer;
 begin
   if CurUninstallStep <> usUninstall then exit;
-  if RegQueryStringValue(HKCU, 'Control Panel\Cursors', '', cur) and (Pos('ALEXalesha', cur) = 1) then
+  if RegQueryStringValue(HKCU, 'Control Panel\Cursors', '', cur) and ((Pos('MechtaFork', cur) = 1) or (Pos('ALEXalesha', cur) = 1)) then
   begin
     for k := 0 to 16 do RegWriteStringValue(HKCU, 'Control Panel\Cursors', RegNames(k), '');
     RegWriteStringValue(HKCU, 'Control Panel\Cursors', '', '');
@@ -413,7 +413,7 @@ end;
 
 
 def installer_iss(out, names):
-    """out/installer/ALEXalesha-Cursors.iss + previewN.bmp; пути к схемам - относительно out."""
+    """out/installer/MechtaFork-Cursors.iss + previewN.bmp; пути к схемам - относительно out."""
     d = os.path.join(out, 'installer'); os.makedirs(d, exist_ok=True)
     files, reg, nm = [], [], []
     for i, name in enumerate(names):
@@ -429,7 +429,7 @@ def installer_iss(out, names):
     fileof = '\n'.join(f"    {k}: Result := '{FILES[key]}';" for k, key in enumerate(KEYS))
     iss = ISS.format(ver=VERSION, files='\n'.join(files) + '\n', reg='\n'.join(reg) + '\n', count=len(names),
                      regnames=regnames, fileof=fileof, names='\n'.join(nm))
-    p = os.path.join(d, 'ALEXalesha-Cursors.iss')
+    p = os.path.join(d, 'MechtaFork-Cursors.iss')
     open(p, 'w', encoding='utf-8-sig', newline='\r\n').write(iss)
     return p
 
@@ -437,30 +437,30 @@ def installer_iss(out, names):
 def store_manifests(out, exe):
     """winget (3 файла) и Scoop по готовому установщику: адрес выпуска GitHub v<VERSION>, sha256 файла."""
     sha = hashlib.sha256(open(exe, 'rb').read()).hexdigest().upper()
-    url = f'https://github.com/ALEXalesha/Cursors/releases/download/v{VERSION}/{os.path.basename(exe)}'
-    w = os.path.join(out, 'installer', 'winget', 'manifests', 'a', 'ALEXalesha', 'Cursors', VERSION)
+    url = f'https://github.com/MechtaFork/Cursors/releases/download/v{VERSION}/{os.path.basename(exe)}'
+    w = os.path.join(out, 'installer', 'winget', 'manifests', 'a', 'MechtaFork', 'Cursors', VERSION)
     os.makedirs(w, exist_ok=True)
-    head = f'PackageIdentifier: ALEXalesha.Cursors\nPackageVersion: {VERSION}\n'
-    open(os.path.join(w, 'ALEXalesha.Cursors.yaml'), 'w', newline='\n').write(
+    head = f'PackageIdentifier: MechtaFork.Cursors\nPackageVersion: {VERSION}\n'
+    open(os.path.join(w, 'MechtaFork.Cursors.yaml'), 'w', newline='\n').write(
         head + 'DefaultLocale: en-US\nManifestType: version\nManifestVersion: 1.6.0\n')
-    open(os.path.join(w, 'ALEXalesha.Cursors.installer.yaml'), 'w', newline='\n').write(
+    open(os.path.join(w, 'MechtaFork.Cursors.installer.yaml'), 'w', newline='\n').write(
         head + 'InstallerType: inno\nScope: user\nInstallModes:\n- interactive\n- silent\nInstallers:\n'
         f'- Architecture: neutral\n  InstallerUrl: {url}\n  InstallerSha256: {sha}\n'
         'ManifestType: installer\nManifestVersion: 1.6.0\n')
-    open(os.path.join(w, 'ALEXalesha.Cursors.locale.en-US.yaml'), 'w', newline='\n').write(
-        head + 'PackageLocale: en-US\nPublisher: ALEXalesha\nPackageName: ALEXalesha Cursors\nLicense: CC-BY-4.0\n'
-        'PackageUrl: https://github.com/ALEXalesha/Cursors\n'
+    open(os.path.join(w, 'MechtaFork.Cursors.locale.en-US.yaml'), 'w', newline='\n').write(
+        head + 'PackageLocale: en-US\nPublisher: MechtaFork\nPackageName: MechtaFork Cursors\nLicense: CC-BY-4.0\n'
+        'PackageUrl: https://github.com/MechtaFork/Cursors\n'
         'ShortDescription: Windows 11 concept style cursor schemes - 24 schemes, 17 roles, up to 256 px, animated.\n'
         'Tags:\n- cursors\n- customization\n- windows-11\nManifestType: defaultLocale\nManifestVersion: 1.6.0\n')
     scoop = {'version': VERSION, 'description': 'Windows 11 concept style cursor schemes (24 schemes, 17 roles).',
-             'homepage': 'https://github.com/ALEXalesha/Cursors', 'license': 'CC-BY-4.0', 'url': url,
+             'homepage': 'https://github.com/MechtaFork/Cursors', 'license': 'CC-BY-4.0', 'url': url,
              'hash': sha.lower(),
              'installer': {'script': ['Start-Process "$dir\\$fname" -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES"'
                                       ' -Wait']},
-             'uninstaller': {'script': ['$u = "$env:LOCALAPPDATA\\ALEXalesha Cursors\\unins000.exe"',
+             'uninstaller': {'script': ['$u = "$env:LOCALAPPDATA\\MechtaFork Cursors\\unins000.exe"',
                                         'if (Test-Path $u) { Start-Process $u -ArgumentList "/VERYSILENT" -Wait }']}}
     s = os.path.join(out, 'installer', 'scoop'); os.makedirs(s, exist_ok=True)
-    open(os.path.join(s, 'alexalesha-cursors.json'), 'w', newline='\n').write(json.dumps(scoop, indent=2) + '\n')
+    open(os.path.join(s, 'mechtafork-cursors.json'), 'w', newline='\n').write(json.dumps(scoop, indent=2) + '\n')
     return w, s
 
 
@@ -484,11 +484,11 @@ def main(out):
     if os.path.exists(iscc):   # сборка установщика и манифестов winget/Scoop
         import subprocess
         subprocess.run([iscc, '/Q', iss], check=True, cwd=os.path.dirname(iss))
-        exe = os.path.join(os.path.dirname(iss), f'ALEXalesha-Cursors-Setup-{VERSION}.exe')
+        exe = os.path.join(os.path.dirname(iss), f'MechtaFork-Cursors-Setup-{VERSION}.exe')
         print(exe, store_manifests(out, exe))
     for sub in ('linux', 'macos'):   # архивы выпуска: все темы Linux одним zip, все .cape одним zip
         import zipfile
-        z = os.path.join(out, f'ALEXalesha-Cursors-{sub}-{VERSION}.zip')
+        z = os.path.join(out, f'MechtaFork-Cursors-{sub}-{VERSION}.zip')
         with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
             for f in sorted(os.listdir(os.path.join(out, sub))):
                 if f.endswith(('.tar.gz', '.cape')): zf.write(os.path.join(out, sub, f), f)

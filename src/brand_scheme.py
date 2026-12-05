@@ -18,8 +18,8 @@ STYLES = {'Solid': (BS._solid_glyph, BS._solid_arrow), 'Neon': (BS.neon_glyph, B
           'Double': (BS2.double_glyph, BS2.double_arrow), 'Pixel': (BS._solid_glyph, BS._solid_arrow)}
 
 # 15 схем: (имя, стиль, палитра)
-SCHEMES = [(f'ALEXalesha Brand {st}', st, LOGO) for st in STYLES] + \
-          [(f'ALEXalesha Brand {p}', 'Solid', PALETTES[p]) for p in PALETTES]
+SCHEMES = [(f'MechtaFork Brand {st}', st, LOGO) for st in STYLES] + \
+          [(f'MechtaFork Brand {p}', 'Solid', PALETTES[p]) for p in PALETTES]
 
 INK0 = B.INK
 def apply(style, pal):

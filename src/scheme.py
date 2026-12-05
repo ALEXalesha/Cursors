@@ -1,4 +1,4 @@
-# Схема курсоров ALEXalesha в духе Windows 11: 17 ролей, варианты dark/light.
+# Схема курсоров MechtaFork в духе Windows 11: 17 ролей, варианты dark/light.
 # Акценты - перелив логотипа <A/> (розовый -> фиолетовый -> голубой) и косая черта.
 import sys, os, math, skia
 

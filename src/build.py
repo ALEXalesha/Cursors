@@ -1,4 +1,4 @@
-# Сборка схем курсоров ALEXalesha: .cur (6 размеров), .ani (Занят, Фоновый режим), install.inf, превью.
+# Сборка схем курсоров MechtaFork: .cur (6 размеров), .ani (Занят, Фоновый режим), install.inf, превью.
 # Запуск: uv run --no-project --with skia-python --with numpy --with "pillow>=11.3" python -I src/build.py <папка вывода>
 import os, sys, struct, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -6,7 +6,9 @@ import skia, numpy as np
 from scheme import ROLES, Style
 import mousex
 
-VERSION = '1.2.1'   # и в README (значок и раздел «Версия»)
+VERSION = '1.3.0'   # и в README (значок и раздел «Версия»)
+
+BRAND, STEAM_NICK = 'MechtaFork', 'ALEXaloysha'   # 05.12: дев-имя и игровой ник (Мастерская Steam)
 
 SIZES = [256, 128, 96, 64, 48, 32]
 PAD = 1.6            # запас под обводку слева/сверху (в единицах 32-px сетки)
@@ -172,7 +174,7 @@ FILES = {'arrow': 'Pointer.cur', 'help': 'Help.cur', 'working': 'Working.ani', '
          'ns': 'Vertical.cur', 'we': 'Horizontal.cur', 'nwse': 'Diagonal1.cur', 'nesw': 'Diagonal2.cur',
          'move': 'Move.cur', 'up': 'Alternate.cur', 'link': 'Link.cur', 'pin': 'Location.cur', 'person': 'Person.cur'}
 
-INF = r'''; {name} - схема курсоров ALEXalesha. Правый щелчок -> «Установить» (в Windows 11: «Показать дополнительные параметры»),
+INF = r'''; {name} - схема курсоров MechtaFork. Правый щелчок -> «Установить» (в Windows 11: «Показать дополнительные параметры»),
 ; затем Параметры -> Bluetooth и устройства -> Мышь -> Дополнительные параметры мыши -> Указатели -> Схема: «{name}».
 [Version]
 signature="$CHICAGO$"
@@ -203,15 +205,15 @@ def inf_text(name, order):
     return INF.format(name=name, paths=paths, files=files).replace(NL, CRLF)
 
 SCHEMES = [  # (перелив, тёмная, прозрачность тела, имя) - итог Алексея 28.11
-    (False, True, 1.0, 'ALEXalesha Classic Dark'), (False, False, 1.0, 'ALEXalesha Classic Light'),
-    (True, True, 1.0, 'ALEXalesha Gradient Dark'), (True, False, 1.0, 'ALEXalesha Gradient Light'),
-    (False, False, 0.75, 'ALEXalesha Clear Light'), (True, True, 0.45, 'ALEXalesha Gradient Clear Dark')]
+    (False, True, 1.0, 'MechtaFork Classic Dark'), (False, False, 1.0, 'MechtaFork Classic Light'),
+    (True, True, 1.0, 'MechtaFork Gradient Dark'), (True, False, 1.0, 'MechtaFork Gradient Light'),
+    (False, False, 0.75, 'MechtaFork Clear Light'), (True, True, 0.45, 'MechtaFork Gradient Clear Dark')]
 # Алексей 29.11 (1.1.0): три классические схемы ещё и без «A» в кольце «Занят» - пустое кольцо, остальное как у пары.
 # Отдельным списком: в медиану площади краски (ink_ref) не входят, размеры - как у пары с «A» (замер по st_m с «A»).
-PLAIN = [(False, True, 1.0, 'ALEXalesha Classic Dark Plain'), (False, False, 1.0, 'ALEXalesha Classic Light Plain'),
-         (False, False, 0.75, 'ALEXalesha Clear Light Plain')]
+PLAIN = [(False, True, 1.0, 'MechtaFork Classic Dark Plain'), (False, False, 1.0, 'MechtaFork Classic Light Plain'),
+         (False, False, 0.75, 'MechtaFork Clear Light Plain')]
 
-HOWTO = """{name} {ver} - ALEXalesha Cursors (CC BY 4.0, https://github.com/ALEXalesha/Cursors)
+HOWTO = """{name} {ver} - MechtaFork Cursors (CC BY 4.0, https://github.com/MechtaFork/Cursors)
 
 RU. Установка: правый щелчок по install.inf -> «Установить» (Windows 11: сначала «Показать дополнительные параметры»).
 Затем: Параметры -> Bluetooth и устройства -> Мышь -> Дополнительные параметры мыши -> Указатели -> Схема «{name}» -> ОК.
@@ -270,12 +272,15 @@ def build_scheme(out, brand, dark, alpha, name, sizes=None, roles=None, pixel=Fa
         f.write(HOWTO.format(name=name, ver=VERSION).replace(NL, CRLF))
     mxd = os.path.join(out, 'MouseX', name); os.makedirs(mxd, exist_ok=True)
     with open(os.path.join(mxd, 'skin.curskin'), 'wb') as f: f.write(mousex.curskin(name, mx))
+    # Мастерская Steam - под игровым ником (Алексей 04.12: «в стиме мой игровой ник, в других местах Мечта»); в zip не входит
+    sname = name.replace(BRAND, STEAM_NICK); sd = os.path.join(out, 'MouseX-steam', sname); os.makedirs(sd, exist_ok=True)
+    with open(os.path.join(sd, 'skin.curskin'), 'wb') as f: f.write(mousex.curskin(sname, mx))
     shrunk = {k: v for k, v in sizes_k.items() if v[1] < v[0] - 1e-6}
     if shrunk: print('  уменьшено из-за края:', {k: (round(a, 3), round(b, 3)) for k, (a, b) in shrunk.items()})
     return d
 
 def pack(out, names, tag=''):
-    z = os.path.join(out, f'ALEXalesha-Cursors{tag}-{VERSION}.zip')
+    z = os.path.join(out, f'MechtaFork-Cursors{tag}-{VERSION}.zip')
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as zf:
         for name in names:
             for fn in sorted(os.listdir(os.path.join(out, name))):

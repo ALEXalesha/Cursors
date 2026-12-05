@@ -145,24 +145,24 @@ def test_cape_cursors(ported):
 def test_web_css_and_png(ported):
     out, names, _ = ported
     for name in names:
-        sid = name.lower().replace('alexalesha ', '').replace(' ', '-')
+        sid = name.lower().replace('mechtafork ', '').replace(' ', '-')
         css = open(os.path.join(out, 'web', sid + '.css'), encoding='utf-8').read()
         for key in KEYS:
-            m = re.search(rf'--alx-{key}: url\("{sid}/{key}\.png"\) (\d+) (\d+), ([a-z-]+);', css)
+            m = re.search(rf'--mf-{key}: url\("{sid}/{key}\.png"\) (\d+) (\d+), ([a-z-]+);', css)
             assert m, (name, key)
             assert int(m.group(1)) < 32 and int(m.group(2)) < 32
             data = open(os.path.join(out, name, Bd.FILES[key]), 'rb').read()
             first = ani_frames(data)[0] if Bd.FILES[key].endswith('.ani') else data
             w32 = [e for e in cur_entries(first) if e[0] == 32][0]
             assert (int(m.group(1)), int(m.group(2))) == (w32[1], w32[2]), (name, key)   # та же точка, что у Windows
-            assert f'--alx-{key}-hd: image-set(' in css
+            assert f'--mf-{key}-hd: image-set(' in css
             assert Image.open(os.path.join(out, 'web', sid, f'{key}.png')).size == (32, 32)
             assert Image.open(os.path.join(out, 'web', sid, f'{key}@2x.png')).size == (64, 64)
-        assert f'.alx-{sid} {{' in css and 'cursor: var(--alx-arrow)' in css
+        assert f'.mf-{sid} {{' in css and 'cursor: var(--mf-arrow)' in css
         assert css.count('{') == css.count('}')
     import json
     pkg = json.load(open(os.path.join(out, 'web', 'package.json')))
-    assert pkg['name'] == 'alexalesha-cursors' and pkg['version'] == P.VERSION and pkg['license'] == 'CC-BY-4.0'
+    assert pkg['name'] == 'mechtafork-cursors' and pkg['version'] == P.VERSION and pkg['license'] == 'CC-BY-4.0'
 
 
 # ---- закон: сценарий установщика - все схемы, 17 файлов в каждой, строка схемы в порядке Windows ----
@@ -195,14 +195,14 @@ def test_installer_compiles(ported):
     r = subprocess.run([ISCC, '/Q', '/DDUMMY', iss], capture_output=True, text=True, cwd=os.path.dirname(iss),
                        creationflags=0x08000000)
     assert r.returncode == 0, r.stdout + r.stderr
-    exe = os.path.join(os.path.dirname(iss), f'ALEXalesha-Cursors-Setup-{P.VERSION}.exe')
+    exe = os.path.join(os.path.dirname(iss), f'MechtaFork-Cursors-Setup-{P.VERSION}.exe')
     assert os.path.getsize(exe) > 100_000
     w, s = P.store_manifests(out, exe)
-    inst = open(os.path.join(w, 'ALEXalesha.Cursors.installer.yaml')).read()
+    inst = open(os.path.join(w, 'MechtaFork.Cursors.installer.yaml')).read()
     import hashlib
     sha = hashlib.sha256(open(exe, 'rb').read()).hexdigest().upper()
     assert f'InstallerSha256: {sha}' in inst and 'InstallerType: inno' in inst and 'Scope: user' in inst
     assert f'/v{P.VERSION}/' in inst
     import json
-    sc = json.load(open(os.path.join(s, 'alexalesha-cursors.json')))
+    sc = json.load(open(os.path.join(s, 'mechtafork-cursors.json')))
     assert sc['hash'] == sha.lower() and sc['version'] == P.VERSION

@@ -22,7 +22,7 @@ def bg_photo(c, x, y, w, h):
     for i in range(0, w, 28): c.drawRect(skia.Rect.MakeXYWH(x + i, y, 6, h), k)
     t = skia.Paint(AntiAlias=True, Color=skia.Color4f(0, 0, 0, 0.6).toColor())
     f = skia.Font(skia.Typeface('Segoe UI'), 11)
-    for j in range(14, h, 22): c.drawString('Lorem ipsum ALEXalesha <A/> 0123', x + 4, y + j, f, t)
+    for j in range(14, h, 22): c.drawString('Lorem ipsum MechtaFork <A/> 0123', x + 4, y + j, f, t)
 
 ROWS = []
 for dark in (True, False):

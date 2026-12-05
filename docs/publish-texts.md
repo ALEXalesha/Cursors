@@ -1,11 +1,11 @@
 # Texts for the cursor sites
 
-Files to upload: `ALEXalesha-Cursors-1.1.0.zip` (9 base schemes) and `ALEXalesha-Cursors-Brand-1.1.0.zip`
+Files to upload: `MechtaFork-Cursors-1.1.0.zip` (9 base schemes) and `MechtaFork-Cursors-Brand-1.1.0.zip`
 (15 brand schemes) from the GitHub release, preview `preview/compare-all-mousex.png`.
 
 ## DeviantArt
 
-**Title:** ALEXalesha Cursors - Windows 11 cursor schemes
+**Title:** MechtaFork Cursors - Windows 11 cursor schemes
 
 **Description:**
 Nine cursor schemes in the style of the Windows 11 concept, plus fifteen brand `</>` schemes.
@@ -20,7 +20,7 @@ Ice, Acid.
 Install: right-click `install.inf` -> Install, then Mouse settings -> Additional mouse settings -> Pointers -> pick the
 scheme.
 
-License: CC BY 4.0 - free to use and change, credit ALEXalesha. Source: https://github.com/ALEXalesha/Cursors
+License: CC BY 4.0 - free to use and change, credit MechtaFork. Source: https://github.com/MechtaFork/Cursors
 
 **Tags:** cursor, cursors, windows11, windows, mousecursor, cursorpack, customization, desktop, minimal, gradient, neon
 
@@ -28,14 +28,14 @@ License: CC BY 4.0 - free to use and change, credit ALEXalesha. Source: https://
 
 Upload each base scheme as its own set (the site takes one set per upload).
 
-**Set name:** ALEXalesha Classic Dark (and so on for the other five)
+**Set name:** MechtaFork Classic Dark (and so on for the other five)
 
 **Description:** Windows 11 concept style, 17 roles, sizes 32-256 px, animated busy cursors. Free, CC BY 4.0.
-Full pack and source: https://github.com/ALEXalesha/Cursors
+Full pack and source: https://github.com/MechtaFork/Cursors
 
 ## itch.io
 
-**Title:** ALEXalesha Cursors
+**Title:** MechtaFork Cursors
 
 **Kind:** Assets -> Cursors / UI; pricing «No payments» off, «Pay what you want», minimum $0.
 
@@ -49,9 +49,9 @@ Full pack and source: https://github.com/ALEXalesha/Cursors
 
 Upload from Mouse X: Saved tab -> pencil on the skin -> Skin editor -> publish to Workshop. One item per scheme.
 
-**Title:** ALEXalesha <scheme name>
+**Title:** MechtaFork <scheme name>
 
-**Description:** Windows 11 concept style cursor skin. Part of ALEXalesha Cursors (CC BY 4.0):
-https://github.com/ALEXalesha/Cursors
+**Description:** Windows 11 concept style cursor skin. Part of MechtaFork Cursors (CC BY 4.0):
+https://github.com/MechtaFork/Cursors
 
 **Tags:** Minimalist, Dark Theme / Light Theme, Image, AVIF

@@ -12,7 +12,7 @@ st = S.Style(True, True)
 for r, (name, style, pal) in enumerate(BR.SCHEMES):
     BR.apply(style, pal)
     y0 = 5 + r * RH
-    c.drawString(name.replace('ALEXalesha ', ''), 10, y0 + RH / 2, font, tp)
+    c.drawString(name.replace('MechtaFork ', ''), 10, y0 + RH / 2, font, tp)
     v = (0x22, 0x29)[r % 2]
     c.drawRect(skia.Rect.MakeXYWH(220, y0, W - 225, RH - 4), skia.Paint(Color=skia.ColorSetRGB(v, v, v)))
     for i, (title, key, fn, hs) in enumerate(BR.ROLES):

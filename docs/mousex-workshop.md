@@ -7,34 +7,34 @@
 ## Описание (одно на все схемы, вставить как есть)
 
 ```
-Part of ALEXalesha Cursors - Windows 11 style cursor schemes drawn in code.
+Part of ALEXaloysha Cursors - Windows 11 style cursor schemes drawn in code.
 13 cursors, sharp up to 256 px, animated busy and working cursors.
 Free under CC BY 4.0. Windows version (install.inf, 17 roles) and all schemes:
-https://github.com/ALEXalesha/Cursors
+https://github.com/MechtaFork/Cursors
 ```
 
 ## Названия и теги
 
 | Название | Теги |
 | --- | --- |
-| ALEXalesha Classic Dark | Minimalist, Dark Theme |
-| ALEXalesha Classic Light | Minimalist, Light Theme |
-| ALEXalesha Clear Light | Minimalist, Light Theme |
-| ALEXalesha Gradient Dark | Minimalist, Dark Theme, Colorful |
-| ALEXalesha Gradient Light | Minimalist, Light Theme, Colorful |
-| ALEXalesha Gradient Clear Dark | Minimalist, Dark Theme, Colorful |
-| ALEXalesha Brand Solid | Colorful, Dark Theme |
-| ALEXalesha Brand Neon | Colorful, Sparkly, Sci-Fi |
-| ALEXalesha Brand Glass | Colorful |
-| ALEXalesha Brand Flat | Colorful, Minimalist |
-| ALEXalesha Brand Chevron | Colorful |
-| ALEXalesha Brand Volume | Colorful |
-| ALEXalesha Brand Sticker | Colorful, Cute |
-| ALEXalesha Brand Thin | Colorful, Minimalist |
-| ALEXalesha Brand Double | Colorful |
-| ALEXalesha Brand Pixel | Pixel Art, Retro, Colorful |
-| ALEXalesha Brand Turquoise | Colorful |
-| ALEXalesha Brand Pink Mint | Colorful, Cute |
-| ALEXalesha Brand Sunset | Colorful |
-| ALEXalesha Brand Ice | Colorful, Light Theme |
-| ALEXalesha Brand Acid | Colorful, Sparkly |
+| ALEXaloysha Classic Dark | Minimalist, Dark Theme |
+| ALEXaloysha Classic Light | Minimalist, Light Theme |
+| ALEXaloysha Clear Light | Minimalist, Light Theme |
+| ALEXaloysha Gradient Dark | Minimalist, Dark Theme, Colorful |
+| ALEXaloysha Gradient Light | Minimalist, Light Theme, Colorful |
+| ALEXaloysha Gradient Clear Dark | Minimalist, Dark Theme, Colorful |
+| ALEXaloysha Brand Solid | Colorful, Dark Theme |
+| ALEXaloysha Brand Neon | Colorful, Sparkly, Sci-Fi |
+| ALEXaloysha Brand Glass | Colorful |
+| ALEXaloysha Brand Flat | Colorful, Minimalist |
+| ALEXaloysha Brand Chevron | Colorful |
+| ALEXaloysha Brand Volume | Colorful |
+| ALEXaloysha Brand Sticker | Colorful, Cute |
+| ALEXaloysha Brand Thin | Colorful, Minimalist |
+| ALEXaloysha Brand Double | Colorful |
+| ALEXaloysha Brand Pixel | Pixel Art, Retro, Colorful |
+| ALEXaloysha Brand Turquoise | Colorful |
+| ALEXaloysha Brand Pink Mint | Colorful, Cute |
+| ALEXaloysha Brand Sunset | Colorful |
+| ALEXaloysha Brand Ice | Colorful, Light Theme |
+| ALEXaloysha Brand Acid | Colorful, Sparkly |

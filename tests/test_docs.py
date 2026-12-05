@@ -23,17 +23,17 @@ ALL_NAMES = [n for *_, n in Bd.SCHEMES] + [n for *_, n in Bd.PLAIN] + [n for n, 
 
 # площадка -> вид ссылки (целиком); обязательные - из задания Алексея
 SITES = {
-    'github': r'https://github\.com/ALEXalesha/Cursors/releases/tag/v(\d+\.\d+\.\d+)',
-    'itch': r'https://alexaloysha\.itch\.io/alexalesha-cursors',
+    'github': r'https://github\.com/MechtaFork/Cursors/releases/tag/v(\d+\.\d+\.\d+)',
+    'itch': r'https://mechtafork\.itch\.io/alexalesha-cursors',
     'rw': r'https://www\.rw-designer\.com/cursor-set/alexalesha-[a-z]+(-[a-z]+)*',
     'deviantart': r'https://www\.deviantart\.com/alexaloysha/art/\d+',
     'artstation': r'https://www\.artstation\.com/artwork/[A-Za-z0-9]+',
     'pling': r'https://www\.pling\.com/p/\d+',
-    'npm': r'https://www\.npmjs\.com/package/alexalesha-cursors',
+    'npm': r'https://www\.npmjs\.com/package/mechtafork-cursors',
     'codepen': r'https://codepen\.io/[\w-]+/pen/[A-Za-z0-9]+',
-    'scoop': r'https://github\.com/ALEXalesha/scoop-bucket',
+    'scoop': r'https://github\.com/MechtaFork/scoop-bucket',
     'winget': r'https://github\.com/microsoft/winget-pkgs/pull/\d+',
-    'gitlab': r'https://gitlab\.com/ALEXalesha/Cursors',
+    'gitlab': r'https://gitlab\.com/MechtaFork/Cursors',
 }
 REQUIRED = {'github', 'itch', 'deviantart', 'rw'}
 # Алексей 04.12: с GitHub ссылок на Steam нет - скины Мастерской независимы, совпадают только названия.
@@ -123,12 +123,13 @@ def test_readme_links_well_formed():
 # ---- закон: таблица схем - все 24 схемы из кода, ссылки совпадают с docs/ ----
 def test_readme_scheme_links_match_code_and_docs():
     rows = scheme_rows(EN, 'en')
-    assert set(rows) == {n.removeprefix('ALEXalesha ') for n in ALL_NAMES}
+    assert set(rows) == {n.removeprefix('MechtaFork ') for n in ALL_NAMES}
     rw = docs_rw()
     assert len(rw) == len(ALL_NAMES)
     for short, rw_url in rows.items():
-        name = 'ALEXalesha ' + short
-        slug = 'alexalesha-' + short.lower().replace(' ', '-')
+        name = 'MechtaFork ' + short
+        slug = 'alexalesha-' + short   # адреса наборов RW-Designer остались прежними (сайт не переименовывает)
+        slug = slug.lower().replace(' ', '-')
         assert site_of(rw_url) == 'rw' and rw_url == 'https://www.rw-designer.com/cursor-set/' + slug, name
         assert rw_url in rw, name
     # ссылки площадок в первой таблице ведут на одну из схем
@@ -159,10 +160,10 @@ def test_readme_version_matches_code():
         assert re.findall(r'badge/status-(\d+\.\d+\.\d+)-', text) == [Bd.VERSION]
         assert re.findall(rf'\({word} (\d+\.\d+\.\d+)\)', text) == [Bd.VERSION]
         gh = [u for s, u, _ in site_rows(text, lang) if s == 'github']
-        assert gh == [f'https://github.com/ALEXalesha/Cursors/releases/tag/v{Bd.VERSION}']
-        for v in re.findall(r'ALEXalesha-Cursors-(?:Setup|linux|macos)-(\d+\.\d+\.\d+)', text):
+        assert gh == [f'https://github.com/MechtaFork/Cursors/releases/tag/v{Bd.VERSION}']
+        for v in re.findall(r'MechtaFork-Cursors-(?:Setup|linux|macos)-(\d+\.\d+\.\d+)', text):
             assert v == P.VERSION
-        assert re.search(r'ALEXalesha-Cursors-Setup-\d', text)
+        assert re.search(r'MechtaFork-Cursors-Setup-\d', text)
 
 
 # ---- закон: шапка по правилам - значки одной строкой с Built with Claude Code, пустая строка, авторство абзацем ----
@@ -358,7 +359,7 @@ def test_inf_built_folders(built):
 
 
 # ---- то, что ушло в выпуск: zip текущей версии в out/, если он собран (out/ не в git) ----
-RELEASED = [os.path.join(ROOT, 'out', f'ALEXalesha-Cursors{t}-{Bd.VERSION}.zip') for t in ('', '-Brand')]
+RELEASED = [os.path.join(ROOT, 'out', f'MechtaFork-Cursors{t}-{Bd.VERSION}.zip') for t in ('', '-Brand')]
 
 
 @pytest.mark.skipif(not all(map(os.path.exists, RELEASED)), reason='zip выпуска не собран в out/')
