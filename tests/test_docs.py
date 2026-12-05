@@ -26,7 +26,7 @@ SITES = {
     'github': r'https://github\.com/MechtaFork/Cursors/releases/tag/v(\d+\.\d+\.\d+)',
     'itch': r'https://mechtafork\.itch\.io/mechtafork-cursors',
     'rw': r'https://www\.rw-designer\.com/cursor-set/alexalesha-[a-z]+(-[a-z]+)*',
-    'deviantart': r'https://www\.deviantart\.com/alexaloysha/art/\d+',
+    'deviantart': r'https://www\.deviantart\.com/mechtafork/art/\d+',
     'artstation': r'https://www\.artstation\.com/artwork/[A-Za-z0-9]+',
     'pling': r'https://www\.pling\.com/p/\d+',
     'npm': r'https://www\.npmjs\.com/package/mechtafork-cursors',
